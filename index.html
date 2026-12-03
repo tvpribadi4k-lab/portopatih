@@ -1,0 +1,2555 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Penanda bahwa JavaScript aktif. Elemen .reveal hanya disembunyikan
+     bila kelas ini ada, sehingga tanpa JS konten tetap terlihat normal. -->
+<script>document.documentElement.classList.add("js");</script>
+
+<title>Fatih Maulana Alfarizi — Portofolio</title>
+<meta name="description" content="Portofolio pribadi Fatih Maulana Alfarizi, Mahasiswa Teknologi Informasi di Universitas Islam Negeri Salatiga.">
+<meta name="author" content="Fatih Maulana Alfarizi">
+<meta name="theme-color" content="#0A1128">
+
+<!-- ===== Open Graph Meta Tags (pratinjau link di WhatsApp, LinkedIn, dll) =====
+     PENTING: setelah di-host, ganti og:image & og:url dengan URL ABSOLUT,
+     mis. https://domainmu.id/assets/portfolio-preview.jpg
+     Path relatif TIDAK akan muncul sebagai gambar di WhatsApp/Instagram. -->
+<meta property="og:title" content="Fatih Maulana Alfarizi — Portofolio">
+<meta property="og:description" content="Portofolio pribadi Fatih Maulana Alfarizi, Mahasiswa Teknologi Informasi di Universitas Islam Negeri Salatiga.">
+<meta property="og:image" content="assets/portfolio-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fatih Maulana Alfarizi, Mahasiswa Teknologi Informasi di Universitas Islam Negeri Salatiga">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Portofolio Fatih Maulana Alfarizi">
+<meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US">
+<!-- <meta property="og:url" content="https://domainmu.id/"> -->
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fatih Maulana Alfarizi — Portofolio">
+<meta name="twitter:description" content="Portofolio pribadi Fatih Maulana Alfarizi, Mahasiswa Teknologi Informasi di Universitas Islam Negeri Salatiga.">
+<meta name="twitter:image" content="assets/portfolio-preview.jpg">
+<meta name="twitter:image:alt" content="Fatih Maulana Alfarizi, Mahasiswa Teknologi Informasi">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Favicon SVG inline (data URI) — tidak butuh file terpisah -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1128'/%3E%3Ctext x='32' y='46' font-family='Sora,Arial,sans-serif' font-size='40' font-weight='800' fill='%237FA0FF' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+
+<!-- Google Fonts: Sora untuk judul/display, Inter untuk teks isi -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome untuk icon -->
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Preload foto profil: ini elemen LCP,dimuat lebih awal agar tampil tanpa jank.
+     aided="" dipakai karena URL-nya berbasis <base>/relatif, bukanmutlak. -->
+<link rel="preload" as="image" href="assets/patihEPE.jpg" fetchpriority="high">
+
+<!-- Schema.org Person: membantu mesin pencari menampilkan kartu profil (rich result).
+     Sesuaai "sameAs" bila kamu punya profil lain (LinkedIn, Instagram, dll). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Fatih Maulana Alfarizi",
+  "url": "https://domainmu.id/",
+  "jobTitle": "Mahasiswa Teknologi Informasi",
+  "email": "mailto:fatihcryouwk@gmail.com",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universitas Islam Negeri Salatiga"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universitas Islam Negeri Salatiga"
+  },
+  "knowsAbout": [
+    "Pencak Silat",
+    "Public Relations",
+    "Komunikasi",
+    "Kepemimpinan",
+    "Event Management"
+  ],
+  "sameAs": [
+    "https://github.com/tvpribadi4k-lab",
+    "https://www.instagram.com/fatihcryouwk/"
+  ]
+}
+</script>
+
+<style>
+/* =========================================================
+   DESIGN TOKENS
+   Palet: dark navy sebagai basis, biru sebagai aksen utama,
+   amber hangat sebagai aksen sekunder (terinspirasi semangat
+   pencak silat), putih lembut untuk teks.
+   ========================================================= */
+:root {
+  --navy-deep:   #0A1128;
+  --navy-mid:    #101C3D;
+  --navy-panel:  #16234C;
+  --navy-panel-2:#1C2C57;
+  --blue:        #4C7CFF;
+  --blue-soft:   #7FA0FF;
+  --amber:       #E3A857;
+  --white:       #F5F7FB;
+  --muted:       #9AA6C7;
+  --line:        rgba(245, 247, 251, 0.10);
+  --line-strong: rgba(245, 247, 251, 0.22);
+
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+
+  --shadow-soft: 0 20px 45px -20px rgba(4, 8, 25, 0.55);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --navbar-h: 76px;
+}
+
+/* =========================================================
+   RESET & BASE
+   ========================================================= */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  /* Cegah layout shift saat scroll bar hilang ketika modal dibuka */
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--navy-deep);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* Kunci scroll halaman saat modal / lightbox terbuka */
+body.is-locked { overflow: hidden; }
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; text-decoration: none; }
+
+ul { list-style: none; }
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+/* Judul section tidak tertutup navbar fixed saat pakai anchor # */
+section[id] { scroll-margin-top: calc(var(--navbar-h) + 16px); }
+
+.section__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section { position: relative; padding: 120px 0; }
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1 !important; transform: none !important; }
+}
+
+/* Eyebrow & titles reused across sections */
+.section__eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+.section__eyebrow--light { color: var(--blue-soft); }
+
+.section__title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: var(--white);
+  margin-bottom: 34px;
+  max-width: 620px;
+}
+.section__title--light { color: var(--white); }
+
+/* Reveal-on-scroll.
+   Hanya aktif bila JS menyalakan kelas "js" pada <html>.
+   Tanpa JS, elemen tetap terlihat 100% (aman). */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger halus untuk kartu dalam grid, supaya kartu tidak muncul
+   serentak melainkan menyusul satu-per-satu saat discroll. */
+.skills__grid .reveal:nth-child(1),
+.projects__grid .reveal:nth-child(1),
+.achievements__grid .reveal:nth-child(1) { transition-delay: 0s; }
+.skills__grid .reveal:nth-child(2),
+.projects__grid .reveal:nth-child(2),
+.achievements__grid .reveal:nth-child(2) { transition-delay: 0.08s; }
+.skills__grid .reveal:nth-child(3),
+.projects__grid .reveal:nth-child(3),
+.achievements__grid .reveal:nth-child(3) { transition-delay: 0.16s; }
+.skills__grid .reveal:nth-child(4),
+.achievements__grid .reveal:nth-child(4) { transition-delay: 0.24s; }
+.skills__grid .reveal:nth-child(5),
+.achievements__grid .reveal:nth-child(5) { transition-delay: 0.32s; }
+.skills__grid .reveal:nth-child(6) { transition-delay: 0.4s; }
+.skills__grid .reveal:nth-child(7) { transition-delay: 0.48s; }
+
+/* Fallback untuk gambar yang belum tersedia / gagal dimuat.
+   Ditambahkan oleh script.js lewat kelas .is-broken pada induknya. */
+.is-broken {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: 16px;
+  border: 1.5px dashed var(--line-strong);
+  background: var(--navy-panel-2);
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  text-align: center;
+}
+.is-broken::after { content: "Gambar belum tersedia"; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.btn:hover { transform: translateY(-3px); }
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--blue), #6B4CFF);
+  color: #fff;
+  box-shadow: 0 14px 30px -10px rgba(76, 124, 255, 0.55);
+}
+.btn--primary:hover { box-shadow: 0 18px 36px -10px rgba(76, 124, 255, 0.7); }
+
+.btn--ghost {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--line);
+}
+.btn--ghost:hover { border-color: var(--blue-soft); background: rgba(76, 124, 255, 0.08); }
+
+.btn--icon {
+  background: var(--navy-panel);
+  color: var(--white);
+  border-color: var(--line);
+}
+.btn--icon:hover { background: var(--navy-panel-2); }
+
+.btn--outline {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(245, 247, 251, 0.3);
+}
+.btn--outline:hover { border-color: #fff; background: rgba(255,255,255,0.06); }
+
+/* Tombol yang belum diisi link-nya (masih href="#") */
+.btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btn[aria-disabled="true"]:hover { transform: none; }
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(10, 17, 40, 0.55);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.navbar.is-scrolled {
+  border-bottom: 1px solid var(--line);
+  background: rgba(10, 17, 40, 0.85);
+}
+
+.navbar__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.navbar__brand {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+.navbar__brand .dot { color: var(--amber); }
+
+.navbar__links {
+  display: flex;
+  gap: 26px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.navbar__links a { transition: color 0.2s ease; position: relative; white-space: nowrap; }
+.navbar__links a:hover { color: var(--white); }
+.navbar__links a::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -6px;
+  width: 0; height: 2px;
+  background: var(--blue-soft);
+  transition: width 0.25s var(--ease);
+}
+.navbar__links a:hover::after { width: 100%; }
+
+/* Tombol CTA khusus menu mobile (desktop memakai .navbar__cta) */
+.navbar__links-cta { display: none; }
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navbar__cta {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+.navbar__cta:hover { border-color: var(--blue-soft); background: rgba(76,124,255,0.1); }
+
+/* Tombol Unduh CV (navbar) */
+.navbar__cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.navbar__cv:hover { border-color: var(--amber); background: var(--navy-panel-2); transform: translateY(-2px); }
+
+/* Saklar bahasa ID / EN */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  transition: border-color 0.2s ease;
+}
+.lang-switch:hover { border-color: var(--blue-soft); }
+.lang-switch__sep { color: rgba(245, 247, 251, 0.45); }
+.lang-switch__option { padding: 2px 4px; transition: color 0.2s ease; }
+.lang-switch__option.is-active { color: var(--white); }
+
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+.navbar__toggle span {
+  width: 22px; height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.navbar__toggle.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.navbar__toggle.is-open span:nth-child(2) { opacity: 0; }
+.navbar__toggle.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 160px 24px 100px;
+  background:
+    radial-gradient(ellipse 900px 500px at 15% 15%, rgba(76, 124, 255, 0.18), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 85% 85%, rgba(227, 168, 87, 0.12), transparent 60%),
+    var(--navy-deep);
+}
+
+.hero__deco { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+}
+.ring--1 { width: 520px; height: 520px; top: -160px; right: -140px; animation: spin 60s linear infinite; }
+.ring--2 { width: 320px; height: 320px; bottom: -100px; left: -80px; border-color: rgba(227,168,87,0.18); animation: spin 46s linear infinite reverse; }
+
+.line {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, var(--blue-soft), transparent);
+  height: 1px;
+  opacity: 0.35;
+}
+.line--1 { width: 340px; top: 22%; left: 6%; transform: rotate(-18deg); }
+.line--2 { width: 260px; bottom: 18%; right: 8%; transform: rotate(14deg); background: linear-gradient(90deg, transparent, var(--amber), transparent); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.hero__inner { position: relative; z-index: 1; max-width: 760px; }
+
+.hero__eyebrow {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--blue-soft);
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.hero__name {
+  font-size: clamp(2.6rem, 7vw, 4.6rem);
+  background: linear-gradient(120deg, #fff 40%, var(--blue-soft) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 22px;
+}
+
+.hero__role {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto 40px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px; height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+.hero__scroll span {
+  width: 4px; height: 8px;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  animation: scrollDot 1.8s ease-in-out infinite;
+}
+@keyframes scrollDot {
+  0% { opacity: 0; transform: translateY(0); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(14px); }
+}
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+.about { background: var(--navy-deep); }
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about__photo { position: relative; }
+
+.about__photo-frame {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  z-index: 1;
+  background: var(--navy-panel-2);
+}
+.about__photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+.about__photo-ring {
+  position: absolute;
+  top: -24px; left: -24px;
+  width: 100%; height: 100%;
+  border: 1px solid var(--amber);
+  opacity: 0.35;
+  border-radius: var(--radius-lg);
+  z-index: 0;
+}
+
+.about__content p { color: var(--muted); margin-bottom: 18px; max-width: 640px; }
+
+/* ---------- Data Diri (detail identitas) ---------- */
+.data-diri {
+  margin-top: 90px;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  box-shadow: var(--shadow-soft);
+}
+
+.data-diri__head { margin-bottom: 10px; }
+.data-diri__head .section__title { margin-bottom: 0; max-width: none; }
+
+.data-diri__grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px 32px;
+}
+
+.data-diri__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.data-diri__item i {
+  width: 42px; height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--navy-panel-2);
+  color: var(--amber);
+  font-size: 1rem;
+}
+
+.data-diri__item > div { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+
+.data-diri__label {
+  font-size: 0.76rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.data-diri__value {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--white);
+  font-size: 0.98rem;
+  word-break: break-word;
+}
+
+.data-diri__link { transition: color 0.2s ease; }
+.data-diri__link:hover { color: var(--blue-soft); }
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+.skills { background: var(--navy-mid); }
+
+.skills__group { margin-top: 0; }
+.skills__group + .skills__group { margin-top: 52px; }
+
+.skills__group-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 22px;
+}
+
+/* Technical / hard skills — badge ringkas */
+.skills__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 11px 20px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--white);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.skill-badge i { color: var(--blue-soft); font-size: 1rem; }
+.skill-badge:hover {
+  transform: translateY(-3px);
+  border-color: rgba(76, 124, 255, 0.4);
+  background: var(--navy-panel-2);
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 30px 24px;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), background 0.3s var(--ease);
+}
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(76, 124, 255, 0.4);
+  background: var(--navy-panel-2);
+}
+.skill-card i {
+  font-size: 1.5rem;
+  color: var(--blue-soft);
+  margin-bottom: 16px;
+  display: inline-block;
+}
+.skill-card h4 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+.skill-card p { color: var(--muted); font-size: 0.92rem; }
+
+/* =========================================================
+   PROYEK / KARYA
+   ========================================================= */
+.projects { background: var(--navy-deep); }
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.project-card {
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(76, 124, 255, 0.4);
+  box-shadow: var(--shadow-soft);
+}
+
+.project-card__thumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--navy-panel-2);
+}
+.project-card__thumb img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+.project-card:hover .project-card__thumb img { transform: scale(1.06); }
+
+.project-card__body {
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+.project-card__body h3 { font-size: 1.1rem; }
+.project-card__body p { color: var(--muted); font-size: 0.92rem; }
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+.project-card__tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--navy-panel-2);
+  color: var(--blue-soft);
+}
+
+.project-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+.project-card__actions .btn { padding: 9px 18px; font-size: 0.82rem; }
+
+/* =========================================================
+   TIMELINE (Pendidikan)
+   ========================================================= */
+.education { background: var(--navy-mid); }
+
+.timeline {
+  position: relative;
+  padding-left: 34px;
+  border-left: 1px solid var(--line);
+}
+
+.timeline__item { position: relative; margin-bottom: 34px; }
+.timeline__item:last-child { margin-bottom: 0; }
+
+.timeline__dot {
+  position: absolute;
+  left: -40px;
+  top: 6px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 4px rgba(76, 124, 255, 0.18);
+}
+
+.timeline__card {
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 26px 28px;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.timeline__card:hover { border-color: rgba(76,124,255,0.35); transform: translateX(4px); }
+.timeline__card h3 { font-size: 1.15rem; margin-bottom: 4px; }
+.timeline__meta { color: var(--amber); font-weight: 600; font-size: 0.88rem; margin-bottom: 10px; }
+.timeline__card p:not(.timeline__meta) { color: var(--muted); }
+
+/* =========================================================
+   PRESTASI, SERTIFIKASI & ORGANISASI
+   ========================================================= */
+.achievements { background: var(--navy-deep); }
+
+.achievements__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.achievement-card {
+  position: relative;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.achievement-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(227, 168, 87, 0.4);
+  box-shadow: var(--shadow-soft);
+}
+
+.achievement-card__thumb {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--navy-panel-2);
+}
+.achievement-card__thumb img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+.achievement-card:hover .achievement-card__thumb img { transform: scale(1.06); }
+
+.achievement-card__body {
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.achievement-card__body h3 { font-size: 1.1rem; }
+.achievement-card__body p { color: var(--muted); font-size: 0.92rem; }
+
+.achievement-card__tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.achievement-card__tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--navy-panel-2);
+  color: var(--amber);
+}
+
+.achievement-card__btn {
+  align-self: flex-start;
+  padding: 10px 20px;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+/* ----- Halaman Detail Bukti Kontribusi ----- */
+.achv-detail {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.achv-detail.is-open { display: flex; }
+
+.achv-detail__panel {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.achv-detail__hero {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--navy-panel-2);
+  overflow: hidden;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+.achv-detail__hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.achv-detail__body {
+  padding: 28px 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.achv-detail__body h3 { font-size: 1.3rem; }
+.achv-detail__body > p { color: var(--muted); line-height: 1.65; }
+
+.achv-detail__gallery-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.achv-detail__gallery-head h4 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--white);
+}
+
+.achv-detail__gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 12px;
+}
+.achv-detail__gallery-empty {
+  color: var(--muted);
+  font-size: 0.85rem;
+  grid-column: 1 / -1;
+}
+
+.achv-detail__photo {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--navy-panel-2);
+}
+.achv-detail__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: transform 0.3s var(--ease);
+}
+.achv-detail__photo:hover img { transform: scale(1.06); }
+
+/* Tombol tutup (dipakai oleh detail & lightbox) */
+.achv-modal__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(10, 17, 40, 0.72);
+  color: var(--white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.achv-modal__close:hover { border-color: var(--amber); color: var(--amber); }
+
+/* ----- Lightbox pratinjau foto ukuran penuh ----- */
+.achv-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+.achv-lightbox.is-open { display: flex; }
+.achv-lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 6, 16, 0.9);
+}
+.achv-lightbox img {
+  position: relative;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+.achv-lightbox__close {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+}
+
+/* =========================================================
+   MINAT
+   ========================================================= */
+.interest { background: var(--navy-mid); }
+
+.interest__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.interest__text p { color: var(--muted); margin-bottom: 16px; }
+.interest__text strong { color: var(--amber); font-weight: 600; }
+
+.interest__card {
+  background: linear-gradient(160deg, var(--navy-panel), var(--navy-panel-2));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 44px 34px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+.interest__card i {
+  font-size: 2.4rem;
+  color: var(--amber);
+  margin-bottom: 18px;
+}
+.interest__card h3 { margin-bottom: 10px; }
+.interest__card p { color: var(--muted); }
+
+/* =========================================================
+   KONTAK
+   ========================================================= */
+.contact {
+  background: linear-gradient(150deg, var(--navy-panel) 0%, var(--navy-deep) 60%);
+  text-align: center;
+}
+.contact .section__eyebrow, .contact .section__title { margin-left: auto; margin-right: auto; }
+.contact__desc { color: var(--muted); max-width: 520px; margin: 0 auto 40px; }
+.contact__actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+
+/* Ikon sosial khusus kontak: bulat, hanya logo, tidak menampilkan nomor/username */
+.contact__socials { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin-top: 28px; }
+.contact__socials-link {
+  width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: var(--navy-panel);
+  border: 1px solid var(--line);
+  color: var(--white);
+  font-size: 1.5rem;
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease), color 0.25s var(--ease);
+}
+.contact__socials-link:hover { transform: translateY(-4px); background: var(--navy-panel-2); }
+.contact__socials-link.is-whatsapp:hover { color: #25D366; border-color: #25D366; }
+.contact__socials-link.is-instagram:hover { color: #E1306C; border-color: #E1306C; }
+.contact__socials-link.is-github:hover { color: #fff; border-color: #fff; background: #000; }
+.contact__socials-link.is-linkedin:hover { color: #0A66C2; border-color: #0A66C2; }
+.contact__socials-link.is-x:hover { color: #fff; border-color: #fff; background: #000; }
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer { padding: 40px 0; border-top: 1px solid var(--line); background: var(--navy-deep); }
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.footer__social { display: flex; flex-wrap: wrap; gap: 16px; }
+.footer__social a {
+  width: 38px; height: 38px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+.footer__social a:hover { border-color: var(--blue-soft); color: var(--blue-soft); transform: translateY(-3px); }
+.footer__social a.is-whatsapp:hover { border-color: #25D366; color: #25D366; }
+.footer__social a.is-instagram:hover { border-color: #E1306C; color: #E1306C; }
+.footer__social a.is-github:hover { border-color: #fff; color: #fff; background: #000; }
+.footer__social a.is-linkedin:hover { border-color: #0A66C2; color: #0A66C2; }
+.footer__social a.is-x:hover { border-color: #fff; color: #fff; background: #000; }
+
+/* =========================================================
+   BACK TO TOP
+   ========================================================= */
+.back-to-top {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--navy-panel);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.3s ease;
+  z-index: 90;
+}
+.back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+.back-to-top:hover { background: var(--navy-panel-2); }
+
+/* =========================================================
+   TOAST + CATATAN NOSCRIPT
+   ========================================================= */
+/* Notifikasi singkat di bawah tengah layar. Hidden lewat
+   visibility supaya tidak bisa grabbed keyboard saat kosong. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 200;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 14px 20px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--amber);
+  border-radius: 12px;
+  background: var(--navy-panel-2);
+  color: var(--white);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 14px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+.toast.is-visible { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
+/* Tombol yang berkasnya belum ada tetap kelihatan sebagai tombol,
+   hanya diredupkan supaya tidak menyesatkan. */
+.is-unavailable {
+  opacity: 0.55;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.noscript-note {
+  margin: 0;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--navy-panel);
+  color: var(--white);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 1024px) {
+  .projects__grid { grid-template-columns: repeat(2, 1fr); }
+  .achievements__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .about__grid { grid-template-columns: 1fr; gap: 44px; }
+  .about__photo { max-width: 360px; margin: 0 auto; }
+  .interest__grid { grid-template-columns: 1fr; }
+  .interest__card { order: -1; }
+}
+
+@media (max-width: 760px) {
+  section { padding: 90px 0; }
+
+  .navbar__links, .navbar__cta { display: none; }
+  .navbar__toggle { display: flex; }
+
+  .navbar__links.is-open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: rgba(10, 17, 40, 0.97);
+    padding: 24px;
+    gap: 18px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* CTA "Hubungi Saya" yang hanya muncul di dalam menu mobile */
+  .navbar__links-cta {
+    display: block;
+    margin-top: 6px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--blue-soft);
+    background: rgba(76, 124, 255, 0.1);
+    color: var(--white);
+    font-weight: 600;
+    text-align: center;
+  }
+  .navbar__links-cta::after { content: none; }
+  .navbar__links-cta:hover { background: rgba(76, 124, 255, 0.18); }
+
+  .navbar__cv span { display: none; }
+  .navbar__cv { padding: 10px; }
+
+  .data-diri { padding: 32px 24px; margin-top: 60px; }
+  .data-diri__grid { grid-template-columns: 1fr; gap: 18px; }
+
+  .hero { padding-top: 130px; }
+  .hero__actions { flex-direction: column; align-items: stretch; }
+  .hero__actions .btn { justify-content: center; }
+
+  .projects__grid { grid-template-columns: 1fr; }
+  .achievements__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .section__inner { padding: 0 18px; }
+  .timeline { padding-left: 26px; }
+  .timeline__dot { left: -32px; }
+  .contact__socials-link { width: 50px; height: 50px; font-size: 1.3rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__brand">Fatih<span class="dot">.</span></a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#home" data-i18n="nav.home">Beranda</a>
+      <a href="#about" data-i18n="nav.about">Tentang</a>
+      <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+      <a href="#projects" data-i18n="nav.projects">Proyek</a>
+      <a href="#education" data-i18n="nav.education">Pendidikan</a>
+      <a href="#achievements-experience" data-i18n="nav.achievements">Prestasi</a>
+      <a href="#interest" data-i18n="nav.interest">Minat</a>
+      <a href="#contact" data-i18n="nav.contact">Kontak</a>
+      <!-- Tombol CTA ini hanya tampil di menu mobile (lihat CSS media query) -->
+      <a href="#contact" class="navbar__links-cta" data-i18n="nav.cta">Hubungi Saya</a>
+    </nav>
+
+    <div class="navbar__right">
+      <!-- Saklar bahasa: Indonesia / English -->
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Ganti bahasa / Switch language">
+        <span class="lang-switch__option is-active" data-lang="id">ID</span>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <span class="lang-switch__option" data-lang="en">EN</span>
+      </button>
+
+      <!-- Tombol Unduh CV (navbar) — taruh file CV_Fatih_Maulana.pdf di folder assets/ -->
+      <a href="assets/CV_Fatih_Maulana.pdf" download class="navbar__cv" data-cv-link>
+        <i class="fa-solid fa-download" aria-hidden="true"></i> <span data-i18n="hero.btnCV">Unduh CV</span>
+      </a>
+
+      <a href="#contact" class="navbar__cta" data-i18n="nav.cta">Hubungi Saya</a>
+    </div>
+
+    <button class="navbar__toggle" id="navToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="home">
+  <!-- Bentuk dekoratif abstrak, terinspirasi jejak langkah pencak silat -->
+  <div class="hero__deco" aria-hidden="true">
+    <span class="ring ring--1"></span>
+    <span class="ring ring--2"></span>
+    <span class="line line--1"></span>
+    <span class="line line--2"></span>
+  </div>
+
+  <div class="hero__inner">
+    <p class="hero__eyebrow" data-i18n="hero.eyebrow">Portofolio Pribadi</p>
+    <h1 class="hero__name">
+      Fatih Maulana<br>Alfarizi
+    </h1>
+    <p class="hero__role" data-i18n="hero.role">Mahasiswa Teknologi Informasi | Universitas Islam Negeri Salatiga</p>
+
+    <div class="hero__actions">
+      <a href="#about" class="btn btn--ghost" data-i18n="hero.btnAbout">Tentang Saya</a>
+      <a href="#contact" class="btn btn--primary" data-i18n="hero.btnContact">Hubungi Saya</a>
+      <a href="assets/CV_Fatih_Maulana.pdf" download class="btn btn--outline" data-cv-link>
+        <i class="fa-solid fa-download" aria-hidden="true"></i> <span data-i18n="hero.btnCV">Unduh CV</span>
+      </a>
+      <a href="https://github.com/tvpribadi4k-lab" target="_blank" rel="noopener" class="btn btn--icon">
+        <i class="fa-brands fa-github" aria-hidden="true"></i> <span data-i18n="hero.btnGithub">Lihat GitHub</span>
+      </a>
+    </div>
+  </div>
+
+  <a href="#about" class="hero__scroll" aria-label="Gulir ke bawah">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== TENTANG SAYA =====
+     ⚠️ CATATAN: angka usia ("20 tahun") di about.p1 harus diperbarui manual
+     setiap tahun agar sesuai dengan data Tanggal Lahir di Data Diri.
+     Lokasi: 2× di bawah (fallback HTML) + 2× di script.js (kunci about.p1 id & en). -->
+<section class="about" id="about">
+  <div class="section__inner about__grid">
+
+    <div class="about__photo reveal">
+      <div class="about__photo-frame">
+        <img src="assets/patihEPE.jpg" width="1086" height="1161" alt="Potret Fatih Maulana Alfarizi" fetchpriority="high">
+      </div>
+      <span class="about__photo-ring" aria-hidden="true"></span>
+    </div>
+
+    <div class="about__content reveal">
+      <p class="section__eyebrow" data-i18n="about.eyebrow">Tentang Saya</p>
+      <h2 class="section__title" data-i18n="about.title">Mengenal saya lebih dekat</h2>
+
+      <p data-i18n="about.p1">Perkenalkan, nama saya Fatih Maulana Alfarizi, seorang mahasiswa berusia 20 tahun yang sedang menempuh pendidikan di Universitas Islam Negeri Salatiga. Saya memiliki minat yang besar dalam bidang olahraga, khususnya pencak silat, yang telah memberikan saya berbagai pengalaman dan prestasi di bidang tersebut.</p>
+
+      <p data-i18n="about.p2">Saya adalah pribadi yang mudah berinteraksi dengan orang lain, terbuka terhadap berbagai hal baru, serta mampu membangun komunikasi yang baik dalam lingkungan yang berbeda. Saya juga memiliki kemampuan untuk beradaptasi dengan cepat terhadap situasi dan lingkungan baru, yang menurut saya menjadi salah satu hal yang membedakan diri saya dari orang lain.</p>
+
+      <p data-i18n="about.p3">Selain menjalani pendidikan, saya juga memiliki pengalaman bekerja paruh waktu untuk mengisi waktu luang dan menambah pengalaman. Saya aktif dalam kegiatan organisasi sebagai bagian dari proses pengembangan diri, terutama dalam membangun kemampuan berkomunikasi, bekerja sama, dan bertanggung jawab.</p>
+
+      <p data-i18n="about.p4">Saya terus berusaha mengenali dan mengembangkan kemampuan yang saya miliki. Bagi saya, setiap hari adalah kesempatan untuk belajar, berkembang, dan beradaptasi menjadi pribadi yang lebih baik. Ke depannya, saya ingin terus meningkatkan kemampuan diri serta siap menghadapi berbagai tantangan dan pengalaman baru.</p>
+    </div>
+
+  </div>
+
+  <!-- ===== DATA DIRI (detail identitas lengkap) ===== -->
+  <div class="section__inner">
+    <div class="data-diri reveal">
+      <div class="data-diri__head">
+        <p class="section__eyebrow" data-i18n="data.eyebrow">Data Diri</p>
+        <h2 class="section__title" data-i18n="data.title">Detail identitas</h2>
+      </div>
+
+      <div class="data-diri__grid">
+        <div class="data-diri__item">
+          <i class="fa-solid fa-user" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.name">Nama Lengkap</span>
+            <span class="data-diri__value">Fatih Maulana Alfarizi</span>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.age">Tanggal Lahir</span>
+            <span class="data-diri__value" data-i18n="data.ageValue">25 Desember 2005</span>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.university">Universitas</span>
+            <span class="data-diri__value">Universitas Islam Negeri Salatiga</span>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.major">Jurusan</span>
+            <span class="data-diri__value">Teknologi Informasi</span>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-id-card" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.status">Status</span>
+            <span class="data-diri__value" data-i18n="data.statusValue">Mahasiswa Aktif</span>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.email">Email</span>
+            <a class="data-diri__value data-diri__link" href="mailto:fatihcryouwk@gmail.com" data-mailto>fatihcryouwk@gmail.com</a>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.github">GitHub</span>
+            <a class="data-diri__value data-diri__link" href="https://github.com/tvpribadi4k-lab" target="_blank" rel="noopener">github.com/tvpribadi4k-lab</a>
+          </div>
+        </div>
+        <div class="data-diri__item">
+          <i class="fa-solid fa-hand-fist" aria-hidden="true"></i>
+          <div>
+            <span class="data-diri__label" data-i18n="data.hobby">Minat</span>
+            <span class="data-diri__value" data-i18n="data.hobbyValue">Olahraga &amp; Pencak Silat</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="skills" id="skills">
+  <div class="section__inner">
+    <p class="section__eyebrow" data-i18n="skills.eyebrow">Keahlian</p>
+    <h2 class="section__title" data-i18n="skills.title">Keahlian &amp; pengalaman saya</h2>
+
+    <!-- Technical / Hard Skills — ringkas dalam bentuk badge -->
+    <div class="skills__group reveal">
+      <h3 class="skills__group-title" data-i18n="skills.hardTitle">Technical / Hard Skills</h3>
+      <div class="skills__badges">
+        <span class="skill-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Git &amp; GitHub</span>
+        <span class="skill-badge"><i class="fa-brands fa-figma" aria-hidden="true"></i> Figma</span>
+        <span class="skill-badge"><i class="fa-brands fa-canva" aria-hidden="true"></i> Canva</span>
+        <span class="skill-badge"><i class="fa-brands fa-microsoft" aria-hidden="true"></i> Microsoft Office Skills</span>
+      </div>
+    </div>
+
+    <!-- Soft Skills — tetap dalam bentuk kartu -->
+    <div class="skills__group">
+      <h3 class="skills__group-title" data-i18n="skills.softTitle">Soft Skills</h3>
+      <div class="skills__grid">
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+          <h4>Responsibility</h4>
+          <p data-i18n="skills.responsibility">Bertanggung jawab penuh atas setiap tugas dan peran yang dipercayakan.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>
+          <h4>Problem Solving</h4>
+          <p data-i18n="skills.problemSolving">Mampu menganalisis masalah dan menemukan solusi secara efektif.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-comments" aria-hidden="true"></i>
+          <h4>Communication &amp; Interpersonal</h4>
+          <p data-i18n="skills.communication">Membangun komunikasi yang baik dalam berbagai lingkungan sosial.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-arrows-spin" aria-hidden="true"></i>
+          <h4>Adaptability</h4>
+          <p data-i18n="skills.adaptability">Cepat beradaptasi terhadap situasi dan lingkungan yang baru.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+          <h4>Teamwork</h4>
+          <p data-i18n="skills.teamwork">Terbiasa bekerja sama dalam tim untuk mencapai tujuan bersama.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+          <h4>Discipline</h4>
+          <p data-i18n="skills.discipline">Menjalankan setiap tanggung jawab dengan disiplin dan konsisten.</p>
+        </div>
+        <div class="skill-card reveal">
+          <i class="fa-solid fa-clock" aria-hidden="true"></i>
+          <h4>Time Management</h4>
+          <p data-i18n="skills.timeManagement">Mengelola waktu antara akademik, organisasi, dan kegiatan lain.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROYEK / KARYA ===== -->
+<!-- =====================================================
+     CARA MENGISI KARTU PROYEK
+     1) Simpan foto/screenshot proyek ke folder assets/, lalu
+        ganti src="assets/proyek-cv.png" dengan nama file Anda.
+        (Kalau file belum ada, kotak "Gambar belum tersedia"
+         otomatis muncul — tidak terlihat rusak.)
+     2) Ganti judul & deskripsi pada teks di bawah ini.
+        Bila ingin tetap mendukung 2 bahasa, ubah juga
+        kunci projectN.title / projectN.desc di kamus
+        TRANSLATIONS (inline script di bawah, bagian id & en).
+     3) Ganti teks tag dengan teknologi yang dipakai.
+     4) Untuk menambah proyek: salin satu blok
+        <article class="project-card reveal">...</article>
+        ke bawahnya, lalu tambahkan kunci projectN di
+        TRANSLATIONS id & en — grid otomatis menyesuaikan.
+     ===================================================== -->
+<section class="projects" id="projects">
+  <div class="section__inner">
+    <p class="section__eyebrow" data-i18n="projects.eyebrow">Proyek &amp; Karya</p>
+    <h2 class="section__title" data-i18n="projects.title">Proyek yang pernah saya kerjakan</h2>
+
+    <div class="projects__grid">
+
+      <article class="project-card reveal">
+        <div class="project-card__thumb">
+          <img src="assets/proyek-cv.png" alt="Poster proyek deteksi objek dan forensik digital" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card__body">
+          <h3 data-i18n="project1.title">Deteksi Objek &amp; Forensik Digital (YOLOv8 + ELA)</h3>
+          <p data-i18n="project1.desc">Sistem computer vision untuk mendeteksi objek menggunakan YOLOv8, dipadukan dengan analisis forensik gambar Error Level Analysis (ELA) untuk memverifikasi manipulasi foto.</p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Python</span>
+            <span class="project-card__tag">YOLOv8</span>
+            <span class="project-card__tag">OpenCV</span>
+            <span class="project-card__tag">ELA</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card__thumb">
+          <img src="assets/proyek-ml.jpg" alt="Tangkapan layar aplikasi prediksi risiko ibu hamil" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card__body">
+          <h3 data-i18n="project2.title">Prediksi Risiko Kesehatan Ibu Hamil</h3>
+          <p data-i18n="project2.desc">Aplikasi web Streamlit yang memprediksi risiko kesehatan ibu hamil (aman, sedang, berisiko) menggunakan algoritma Logistic Regression dan dataset Maternal Health Risk.</p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Python</span>
+            <span class="project-card__tag">Streamlit</span>
+            <span class="project-card__tag">Scikit-learn</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card__thumb">
+          <img src="assets/proyek-store.jpg" alt="Tangkapan layar website StorePahala" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card__body">
+          <h3 data-i18n="project3.title">StorePahala — Website Fashion</h3>
+          <p data-i18n="project3.desc">Website katalog toko fashion yang responsif di semua ukuran layar, dibangun dengan Bootstrap 5 dan tampilan modern profesional.</p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">HTML</span>
+            <span class="project-card__tag">CSS</span>
+            <span class="project-card__tag">Bootstrap 5</span>
+            <span class="project-card__tag">JavaScript</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card__thumb">
+          <img src="assets/proyek-iot.jpg" alt="Tangkapan layar sistem deteksi pencuri berbasis ESP32" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card__body">
+          <h3 data-i18n="project4.title">Deteksi Pencuri Berbasis ESP32 (IoT)</h3>
+          <p data-i18n="project4.desc">Sistem keamanan pintu berbasis ESP32 yang menggabungkan sensor pintu, ultrasonik, buzzer, dan servo, dilengkapi notifikasi real-time melalui Telegram dan Blynk.</p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">ESP32</span>
+            <span class="project-card__tag">Arduino</span>
+            <span class="project-card__tag">Telegram</span>
+            <span class="project-card__tag">Blynk</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card__thumb">
+          <img src="assets/proyek-flutter.jpg" alt="Tangkapan layar aplikasi RuangKampus" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card__body">
+          <h3 data-i18n="project5.title">RuangKampus — Aplikasi Flutter</h3>
+          <p data-i18n="project5.desc">Aplikasi mobile Flutter untuk pemesanan ruang kampus dengan antarmuka glassmorphism, autentikasi pengguna, dan penyimpanan data lokal SQLite.</p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Flutter</span>
+            <span class="project-card__tag">Dart</span>
+            <span class="project-card__tag">SQLite</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PENDIDIKAN ===== -->
+<section class="education" id="education">
+  <div class="section__inner">
+    <p class="section__eyebrow" data-i18n="education.eyebrow">Pendidikan</p>
+    <h2 class="section__title" data-i18n="education.title">Latar belakang akademik</h2>
+
+    <div class="timeline">
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <h3>Universitas Islam Negeri Salatiga</h3>
+          <p class="timeline__meta" data-i18n="education.program">Program Studi Teknologi Informasi</p>
+          <p data-i18n="education.desc">Status: Mahasiswa Aktif — menempuh pendidikan tinggi sambil aktif dalam berbagai kegiatan organisasi dan pengembangan diri.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRESTASI, SERTIFIKASI & PENGALAMAN ORGANISASI ===== -->
+<!-- =====================================================
+     CARA KERJA KARTU PRESTASI / SERTIFIKASI / ORGANISASI
+     Tiap kartu <article class="achievement-card"> punya 2 bagian bukti:
+     1) SAMPUL (cover) — foto utama di dalam .achievement-card__thumb.
+        Ini yang tampil di grid DAN di halaman detail.
+     2) FOTO BUKTI TAMBAHAN — isi atribut data-gallery="" pada
+        <article> dengan daftar path foto, dipisah koma, mis:
+        data-gallery="assets/bukti-1.jpg,assets/bukti-2.jpg"
+        Foto-foto ini muncul di galeri saat kartu diklik.
+        Kosongkan data-gallery="" jika tidak ada foto tambahan.
+
+     Untuk menambah kartu baru: salin satu blok <article
+     class="achievement-card reveal" data-achv-id="achvX" ...>
+     di bawah ini, ganti achvX dengan id unik (mis. achv5), lalu
+     ganti foto, judul, deskripsi, tag, dan teks tombolnya.
+     ===================================================== -->
+<section class="achievements" id="achievements-experience">
+  <div class="section__inner">
+    <p class="section__eyebrow" data-i18n="achievements.eyebrow">Prestasi, Sertifikasi &amp; Organisasi</p>
+    <h2 class="section__title" data-i18n="achievements.title">Bukti kontribusi dan pencapaian saya</h2>
+
+    <div class="achievements__grid">
+
+      <!-- Kartu 1 — Prestasi Pencak Silat -->
+      <article class="achievement-card reveal" data-achv-id="achv1" data-gallery="">
+        <div class="achievement-card__thumb">
+          <!-- SAMPUL. Ganti dengan foto sampul yang Anda inginkan. -->
+          <img src="assets/pepe_silat.jpg" width="756" height="630" alt="Sampul prestasi Juara Kejuaraan Pencak Silat" loading="lazy" decoding="async">
+        </div>
+        <div class="achievement-card__body">
+          <div class="achievement-card__tags">
+            <span class="achievement-card__tag" data-i18n="tag.pencakSilat">Pencak Silat</span>
+            <span class="achievement-card__tag" data-i18n="tag.prestasiAtletik">Prestasi Atletik</span>
+            <span class="achievement-card__tag" data-i18n="tag.kedisiplinan">Kedisiplinan</span>
+          </div>
+          <h3 data-i18n="achv1.title">Juara Kejuaraan Pencak Silat</h3>
+          <p data-i18n="achv1.desc">Meraih juara pada kejuaraan pencak silat tingkat kompetisi melalui latihan yang konsisten dan disiplin tinggi, mencerminkan mentalitas kompetitif dalam menghadapi tantangan.</p>
+          <button type="button" class="btn btn--ghost achievement-card__btn js-view-achv" data-achv-id="achv1"><i class="fa-solid fa-award" aria-hidden="true"></i> <span data-i18n="achv1.btn">Lihat Piagam</span></button>
+        </div>
+      </article>
+
+      <!-- Kartu 2 — Pelatih Keatletan -->
+      <article class="achievement-card reveal" data-achv-id="achv2" data-gallery="">
+        <div class="achievement-card__thumb">
+          <img src="assets/pp_coach.jpg" width="864" height="669" alt="Dokumentasicuando sebagai pelatih bidang keatletan" loading="lazy" decoding="async">
+        </div>
+        <div class="achievement-card__body">
+          <div class="achievement-card__tags">
+            <span class="achievement-card__tag" data-i18n="tag.coaching">Coaching</span>
+            <span class="achievement-card__tag" data-i18n="tag.athletics">Keatletan</span>
+            <span class="achievement-card__tag" data-i18n="tag.sports">Olahraga</span>
+          </div>
+          <h3 data-i18n="achv2.title">Pelatih dalam Bidang Keatletan</h3>
+          <p data-i18n="achv2.desc">Melatih dan membimbing atlet dalam pengembangan fisik, teknik, serta mental untuk mencapai performa terbaik dalam cabang olahraga keatletan.</p>
+          <button type="button" class="btn btn--ghost achievement-card__btn js-view-achv" data-achv-id="achv2">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i> <span data-i18n="achv2.btn">Lihat Dokumentasi Atlet</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Kartu 3 — Pengalaman Organisasi HMPS -->
+      <article class="achievement-card reveal" data-achv-id="achv3" data-gallery="">
+        <div class="achievement-card__thumb">
+          <img src="assets/hmps_pp.jpg" width="752" height="700" alt="Dokumentasi kegiatan Humas HMPS Teknologi Informasi" loading="lazy" decoding="async">
+        </div>
+        <div class="achievement-card__body">
+          <div class="achievement-card__tags">
+            <span class="achievement-card__tag" data-i18n="tag.hmps">HMPS</span>
+            <span class="achievement-card__tag" data-i18n="tag.publicRelations">Public Relations</span>
+            <span class="achievement-card__tag" data-i18n="tag.communication">Komunikasi</span>
+            <span class="achievement-card__tag" data-i18n="tag.leadership">Kepemimpinan</span>
+          </div>
+          <h3 data-i18n="achv3.title">Humas HMPS Teknologi Informasi</h3>
+          <p data-i18n="achv3.desc">Mengelola komunikasi publik dan membangun hubungan dengan pihak internal maupun eksternal untuk mendukung publikasi program kerja serta mengoordinasikan informasi kegiatan, guna meningkatkan efektivitas komunikasi organisasi.</p>
+          <button type="button" class="btn btn--ghost achievement-card__btn js-view-achv" data-achv-id="achv3"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-i18n="achv3.btn">Dokumentasi Kegiatan</span></button>
+        </div>
+      </article>
+
+      <!-- Kartu 4 — Pengalaman Organisasi PMII -->
+      <article class="achievement-card reveal" data-achv-id="achv4" data-gallery="">
+        <div class="achievement-card__thumb">
+          <img src="assets/pp_pmii.jpg" width="828" height="1072" alt="Dokumentasi kegiatan Pengurus PMII Bidang HKOG" loading="lazy" decoding="async">
+        </div>
+        <div class="achievement-card__body">
+          <div class="achievement-card__tags">
+            <span class="achievement-card__tag" data-i18n="tag.pmii">PMII</span>
+            <span class="achievement-card__tag" data-i18n="tag.hkog">HKOG</span>
+            <span class="achievement-card__tag" data-i18n="tag.organization">Organisasi</span>
+            <span class="achievement-card__tag" data-i18n="tag.teamwork">Kerja Sama</span>
+          </div>
+          <h3 data-i18n="achv4.title">Pengurus PMII Bidang HKOG</h3>
+          <p data-i18n="achv4.desc">Merancang program serta mengorganisasikan dan mengoordinasikan kegiatan bersama tim, sekaligus mendukung pengembangan anggota melalui komunikasi organisasi yang aktif.</p>
+          <button type="button" class="btn btn--ghost achievement-card__btn js-view-achv" data-achv-id="achv4"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-i18n="achv4.btn">Dokumentasi Kegiatan</span></button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ===== HALAMAN DETAIL: Sampul, Deskripsi & Foto Bukti Tambahan ===== -->
+  <div class="achv-detail" id="achvDetailModal" aria-hidden="true">
+    <div class="achv-detail__backdrop" id="achvDetailBackdrop"></div>
+    <div class="achv-detail__panel" id="achvDetailPanel" role="dialog" aria-modal="true" aria-labelledby="achvDetailTitle" tabindex="-1">
+      <button type="button" class="achv-modal__close" id="achvDetailClose" aria-label="Tutup halaman detail">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="achv-detail__hero">
+        <img id="achvDetailImage" alt="">
+      </div>
+
+      <div class="achv-detail__body">
+        <div class="achievement-card__tags" id="achvDetailTags"></div>
+        <h3 id="achvDetailTitle"></h3>
+        <p id="achvDetailDesc"></p>
+
+        <div class="achv-detail__gallery-head">
+          <h4 data-i18n="achv.galleryTitle">Foto Bukti Tambahan</h4>
+        </div>
+
+        <!-- Galeri diisi otomatis oleh script.js dari atribut data-gallery
+             pada kartu di atas — tidak perlu diedit di sini. -->
+        <div class="achv-detail__gallery" id="achvDetailGallery">
+          <p class="achv-detail__gallery-empty" id="achvDetailGalleryEmpty" data-i18n="achv.galleryEmpty">Belum ada foto bukti tambahan untuk kartu ini.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX: Pratinjau Foto Ukuran Penuh ===== -->
+<div class="achv-lightbox" id="achvLightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto ukuran penuh" aria-hidden="true" tabindex="-1">
+  <div class="achv-lightbox__backdrop" id="achvLightboxBackdrop"></div>
+  <img id="achvLightboxImage" alt="">
+  <button type="button" class="achv-modal__close achv-lightbox__close" id="achvLightboxClose" aria-label="Tutup pratinjau foto">
+    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+  </button>
+</div>
+
+<!-- ===== MINAT ===== -->
+<section class="interest" id="interest">
+  <div class="section__inner interest__grid">
+    <div class="interest__text reveal">
+      <p class="section__eyebrow" data-i18n="interest.eyebrow">Minat &amp; Prestasi</p>
+      <h2 class="section__title" data-i18n="interest.title">Di luar bangku kuliah</h2>
+      <p data-i18n="interest.p1">Saya memiliki minat besar dalam bidang olahraga, khususnya <strong>pencak silat</strong>, seni bela diri tradisional yang telah menjadi bagian penting dari perjalanan hidup saya.</p>
+      <p data-i18n="interest.p2">Melalui latihan yang konsisten dan disiplin, saya telah memperoleh berbagai pengalaman dan prestasi sebagai atlet pencak silat — sebuah perjalanan yang mengajarkan saya arti kerja keras, fokus, dan pengendalian diri.</p>
+    </div>
+
+    <div class="interest__card reveal">
+      <i class="fa-solid fa-hand-fist" aria-hidden="true"></i>
+      <h3 data-i18n="interest.cardTitle">Pencak Silat</h3>
+      <p data-i18n="interest.cardDesc">Pengalaman dan prestasi sebagai atlet pencak silat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KONTAK ===== -->
+<section class="contact" id="contact">
+  <div class="section__inner">
+    <p class="section__eyebrow section__eyebrow--light" data-i18n="contact.eyebrow">Kontak</p>
+    <h2 class="section__title section__title--light" data-i18n="contact.title">Mari terhubung</h2>
+    <p class="contact__desc" data-i18n="contact.desc">Terbuka untuk diskusi, kolaborasi, maupun sekadar menyapa. Silakan hubungi saya melalui email, WhatsApp, LinkedIn, atau kunjungi profil GitHub saya.</p>
+
+    <div class="contact__actions">
+      <a href="mailto:fatihcryouwk@gmail.com" data-mailto class="btn btn--primary">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> fatihcryouwk@gmail.com
+      </a>
+      <a href="assets/CV_Fatih_Maulana.pdf" download class="btn btn--outline" data-cv-link>
+        <i class="fa-solid fa-download" aria-hidden="true"></i> <span data-i18n="hero.btnCV">Unduh CV</span>
+      </a>
+      <a href="https://github.com/tvpribadi4k-lab" target="_blank" rel="noopener" class="btn btn--outline">
+        <i class="fa-brands fa-github" aria-hidden="true"></i> github.com/tvpribadi4k-lab
+      </a>
+    </div>
+
+    <!-- Ikon media sosial -->
+    <div class="contact__socials">
+      <a href="https://wa.me/6281233086506" target="_blank" rel="noopener" class="contact__socials-link is-whatsapp" aria-label="Chat via WhatsApp" title="WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.instagram.com/7031lanaa_?igsi=OGY5Zmh1endzdXkw&amp;utm_source=qr" target="_blank" rel="noopener" class="contact__socials-link is-instagram" aria-label="Kunjungi Instagram saya" title="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+      </a>
+      <a href="https://github.com/tvpribadi4k-lab" target="_blank" rel="noopener" class="contact__socials-link is-github" aria-label="Kunjungi GitHub saya" title="GitHub">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/mzfth-42b325433" target="_blank" rel="noopener" class="contact__socials-link is-linkedin" aria-label="Kunjungi LinkedIn saya" title="LinkedIn">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+      </a>
+      <a href="https://x.com/MFatih017" target="_blank" rel="noopener" class="contact__socials-link is-x" aria-label="Kunjungi X saya" title="X (Twitter)">
+        <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="section__inner footer__inner">
+    <p>&copy; <span id="year"></span> <span data-i18n="footer.copy">Fatih Maulana Alfarizi. Dibuat dengan HTML, CSS &amp; JavaScript.</span></p>
+    <div class="footer__social">
+      <a href="https://github.com/tvpribadi4k-lab" target="_blank" rel="noopener" class="is-github" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a href="mailto:fatihcryouwk@gmail.com" data-mailto aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      <a href="https://wa.me/6281233086506" target="_blank" rel="noopener" class="is-whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      <a href="https://www.instagram.com/7031lanaa_?igsi=OGY5Zmh1endzdXkw&amp;utm_source=qr" target="_blank" rel="noopener" class="is-instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/in/mzfth-42b325433" target="_blank" rel="noopener" class="is-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+      <a href="https://x.com/MFatih017" target="_blank" rel="noopener" class="is-x" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Tombol kembali ke atas -->
+<button id="backToTop" class="back-to-top" type="button" aria-label="Kembali ke atas">
+  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- Notifikasi singkat (mis. saat berkas CV belum tersedia).
+     role="status" + aria-live="polite" supaya dibacakan screen reader. -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Peringatan jika JavaScript nonaktif. Konten tetap terbaca, hanya
+     efek animasi/terjemahkan yang tidak berjalan. -->
+<noscript>
+  <div class="noscript-note">
+    JavaScript sedang nonaktif, jadi terjemahan ID/EN dan animasi tidak berjalan.
+    Semua isi halaman tetap dapat dibaca.
+  </div>
+</noscript>
+
+<script>
+/* =========================================================
+   script.js (inline) — interaktivitas + sistem ganti bahasa (ID/EN)
+
+   CARA MENGAJIBKAN ISI TEKS:
+   1) Sumber utama ada di HTML sebagai fallback (Indonesia).
+      Pastikan isi fallback di <body> selalu SAMA dengan
+      TRANSLATIONS.id di bawah, kalau tidak akan terlihat "kedip".
+   2) Nilai di TRANSLATIONS boleh memakai tag HTML sederhana
+      (mis. <strong>) karena diterapkan lewat innerHTML.
+      JANGAN pernah menyisipkan input pengguna ke dalam kamus ini.
+   ========================================================= */
+
+/* ---------- Alamat email (dipakai 3×, diringkas jadi 1 konstanta) ---------- */
+const MAILTO_SUBJECT = "Career Opportunity for Fatih Maulana Alfarizi";
+const MAILTO_BODY =
+  "Hello Fatih,\n\n" +
+  "I visited your portfolio and would like to contact you regarding " +
+  "a potential opportunity.\n\n" +
+  "Best regards,";
+const MAILTO_URL =
+  "mailto:fatihcryouwk@gmail.com?subject=" +
+  encodeURIComponent(MAILTO_SUBJECT) +
+  "&body=" +
+  encodeURIComponent(MAILTO_BODY);
+
+/* ---------- Kamus terjemahan ---------- */
+const TRANSLATIONS = {
+  id: {
+    "nav.home": "Beranda",
+    "nav.about": "Tentang",
+    "nav.skills": "Keahlian",
+    "nav.projects": "Proyek",
+    "nav.education": "Pendidikan",
+    "nav.achievements": "Prestasi",
+    "nav.interest": "Minat",
+    "nav.contact": "Kontak",
+    "nav.cta": "Hubungi Saya",
+
+    "hero.eyebrow": "Portofolio Pribadi",
+    "hero.role": "Mahasiswa Teknologi Informasi | Universitas Islam Negeri Salatiga",
+    "hero.btnAbout": "Tentang Saya",
+    "hero.btnContact": "Hubungi Saya",
+    "hero.btnCV": "Unduh CV",
+    "hero.btnGithub": "Lihat GitHub",
+
+    "about.eyebrow": "Tentang Saya",
+    "about.title": "Mengenal saya lebih dekat",
+    "about.p1": "Perkenalkan, nama saya Fatih Maulana Alfarizi, seorang mahasiswa berusia 20 tahun yang sedang menempuh pendidikan di Universitas Islam Negeri Salatiga. Saya memiliki minat yang besar dalam bidang olahraga, khususnya pencak silat, yang telah memberikan saya berbagai pengalaman dan prestasi di bidang tersebut.",
+    "about.p2": "Saya adalah pribadi yang mudah berinteraksi dengan orang lain, terbuka terhadap berbagai hal baru, serta mampu membangun komunikasi yang baik dalam lingkungan yang berbeda. Saya juga memiliki kemampuan untuk beradaptasi dengan cepat terhadap situasi dan lingkungan baru, yang menurut saya menjadi salah satu hal yang membedakan diri saya dari orang lain.",
+    "about.p3": "Selain menjalani pendidikan, saya juga memiliki pengalaman bekerja paruh waktu untuk mengisi waktu luang dan menambah pengalaman. Saya aktif dalam kegiatan organisasi sebagai bagian dari proses pengembangan diri, terutama dalam membangun kemampuan berkomunikasi, bekerja sama, dan bertanggung jawab.",
+    "about.p4": "Saya terus berusaha mengenali dan mengembangkan kemampuan yang saya miliki. Bagi saya, setiap hari adalah kesempatan untuk belajar, berkembang, dan beradaptasi menjadi pribadi yang lebih baik. Ke depannya, saya ingin terus meningkatkan kemampuan diri serta siap menghadapi berbagai tantangan dan pengalaman baru.",
+
+    "data.eyebrow": "Data Diri",
+    "data.title": "Detail identitas",
+    "data.name": "Nama Lengkap",
+    "data.age": "Tanggal Lahir",
+    "data.ageValue": "25 Desember 2005",
+    "data.university": "Universitas",
+    "data.major": "Jurusan",
+    "data.status": "Status",
+    "data.statusValue": "Mahasiswa Aktif",
+    "data.email": "Email",
+    "data.github": "GitHub",
+    "data.hobby": "Minat",
+    "data.hobbyValue": "Olahraga &amp; Pencak Silat",
+
+    "skills.eyebrow": "Keahlian",
+    "skills.title": "Keahlian &amp; pengalaman saya",
+    "skills.hardTitle": "Technical / Hard Skills",
+    "skills.softTitle": "Soft Skills",
+    "skills.responsibility": "Bertanggung jawab penuh atas setiap tugas dan peran yang dipercayakan.",
+    "skills.problemSolving": "Mampu menganalisis masalah dan menemukan solusi secara efektif.",
+    "skills.communication": "Membangun komunikasi yang baik dalam berbagai lingkungan sosial.",
+    "skills.adaptability": "Cepat beradaptasi terhadap situasi dan lingkungan yang baru.",
+    "skills.teamwork": "Terbiasa bekerja sama dalam tim untuk mencapai tujuan bersama.",
+    "skills.discipline": "Menjalankan setiap tanggung jawab dengan disiplin dan konsisten.",
+    "skills.timeManagement": "Mengelola waktu antara akademik, organisasi, dan kegiatan lain.",
+
+    "projects.eyebrow": "Proyek &amp; Karya",
+    "projects.title": "Proyek yang pernah saya kerjakan",
+    "projects.githubRepo": "GitHub Repo",
+
+    "project1.title": "Deteksi Objek &amp; Forensik Digital (YOLOv8 + ELA)",
+    "project1.desc": "Sistem computer vision untuk mendeteksi objek menggunakan YOLOv8, dipadukan dengan analisis forensik gambar Error Level Analysis (ELA) untuk memverifikasi manipulasi foto.",
+    "project2.title": "Prediksi Risiko Kesehatan Ibu Hamil",
+    "project2.desc": "Aplikasi web Streamlit yang memprediksi risiko kesehatan ibu hamil (aman, sedang, berisiko) menggunakan algoritma Logistic Regression dan dataset Maternal Health Risk.",
+    "project3.title": "StorePahala — Website Fashion",
+    "project3.desc": "Website katalog toko fashion yang responsif di semua ukuran layar, dibangun dengan Bootstrap 5 dan tampilan modern profesional.",
+    "project4.title": "Deteksi Pencuri Berbasis ESP32 (IoT)",
+    "project4.desc": "Sistem keamanan pintu berbasis ESP32 yang menggabungkan sensor pintu, ultrasonik, buzzer, dan servo, dilengkapi notifikasi real-time melalui Telegram dan Blynk.",
+    "project5.title": "RuangKampus — Aplikasi Flutter",
+    "project5.desc": "Aplikasi mobile Flutter untuk pemesanan ruang kampus dengan antarmuka glassmorphism, autentikasi pengguna, dan penyimpanan data lokal SQLite.",
+
+    "education.eyebrow": "Pendidikan",
+    "education.title": "Latar belakang akademik",
+    "education.program": "Program Studi Teknologi Informasi",
+    "education.desc": "Status: Mahasiswa Aktif — menempuh pendidikan tinggi sambil aktif dalam berbagai kegiatan organisasi dan pengembangan diri.",
+
+    "achievements.eyebrow": "Prestasi, Sertifikasi &amp; Organisasi",
+    "achievements.title": "Bukti kontribusi dan pencapaian saya",
+
+    "tag.pencakSilat": "Pencak Silat",
+    "tag.prestasiAtletik": "Prestasi Atletik",
+    "tag.kedisiplinan": "Kedisiplinan",
+    "tag.coaching": "Coaching",
+    "tag.athletics": "Keatletan",
+    "tag.sports": "Olahraga",
+    "tag.hmps": "HMPS",
+    "tag.publicRelations": "Public Relations",
+    "tag.communication": "Komunikasi",
+    "tag.leadership": "Kepemimpinan",
+    "tag.pmii": "PMII",
+    "tag.hkog": "HKOG",
+    "tag.organization": "Organisasi",
+    "tag.teamwork": "Kerja Sama",
+
+    "achv1.title": "Juara Kejuaraan Pencak Silat",
+    "achv1.desc": "Meraih juara pada kejuaraan pencak silat tingkat kompetisi melalui latihan yang konsisten dan disiplin tinggi, mencerminkan mentalitas kompetitif dalam menghadapi tantangan.",
+    "achv1.btn": "Lihat Piagam",
+
+    "achv2.title": "Pelatih dalam Bidang Keatletan",
+    "achv2.desc": "Melatih dan membimbing atlet dalam pengembangan fisik, teknik, serta mental untuk mencapai performa terbaik dalam cabang olahraga keatletan.",
+    "achv2.btn": "Lihat Dokumentasi Atlet",
+
+    "achv3.title": "Humas HMPS Teknologi Informasi",
+    "achv3.desc": "Mengelola komunikasi publik dan membangun hubungan dengan pihak internal maupun eksternal untuk mendukung publikasi program kerja serta mengoordinasikan informasi kegiatan, guna meningkatkan efektivitas komunikasi organisasi.",
+    "achv3.btn": "Dokumentasi Kegiatan",
+
+    "achv4.title": "Pengurus PMII Bidang HKOG",
+    "achv4.desc": "Merancang program serta mengorganisasikan dan mengoordinasikan kegiatan bersama tim, sekaligus mendukung pengembangan anggota melalui komunikasi organisasi yang aktif.",
+    "achv4.btn": "Dokumentasi Kegiatan",
+
+    "achv.galleryTitle": "Foto Bukti Tambahan",
+    "achv.galleryEmpty": "Belum ada foto bukti tambahan untuk kartu ini.",
+
+    "interest.eyebrow": "Minat &amp; Prestasi",
+    "interest.title": "Di luar bangku kuliah",
+    "interest.p1": "Saya memiliki minat besar dalam bidang olahraga, khususnya <strong>pencak silat</strong>, seni bela diri tradisional yang telah menjadi bagian penting dari perjalanan hidup saya.",
+    "interest.p2": "Melalui latihan yang konsisten dan disiplin, saya telah memperoleh berbagai pengalaman dan prestasi sebagai atlet pencak silat — sebuah perjalanan yang mengajarkan saya arti kerja keras, fokus, dan pengendalian diri.",
+    "interest.cardTitle": "Pencak Silat",
+    "interest.cardDesc": "Pengalaman dan prestasi sebagai atlet pencak silat.",
+
+    "contact.eyebrow": "Kontak",
+    "contact.title": "Mari terhubung",
+    "contact.desc": "Terbuka untuk diskusi, kolaborasi, maupun sekadar menyapa. Silakan hubungi saya melalui email, WhatsApp, LinkedIn, atau kunjungi profil GitHub saya.",
+
+    "footer.copy": "Fatih Maulana Alfarizi. Dibuat dengan HTML, CSS &amp; JavaScript."
+  },
+
+  en: {
+    "nav.home": "Home",
+    "nav.about": "About",
+    "nav.skills": "Skills",
+    "nav.projects": "Projects",
+    "nav.education": "Education",
+    "nav.achievements": "Achievements",
+    "nav.interest": "Interests",
+    "nav.contact": "Contact",
+    "nav.cta": "Contact Me",
+
+    "hero.eyebrow": "Personal Portfolio",
+    "hero.role": "Information Technology Student | Salatiga State Islamic University",
+    "hero.btnAbout": "About Me",
+    "hero.btnContact": "Contact Me",
+    "hero.btnCV": "Download CV",
+    "hero.btnGithub": "View GitHub",
+
+    "about.eyebrow": "About Me",
+    "about.title": "Getting to know me",
+    "about.p1": "My name is Fatih Maulana Alfarizi, a 20-year-old student currently studying at Salatiga State Islamic University. I have a strong interest in sports, especially pencak silat, which has given me a wide range of experience and achievements in that field.",
+    "about.p2": "I'm someone who finds it easy to interact with others, stays open to new things, and can build good communication across different environments. I'm also able to adapt quickly to new situations and surroundings, which I feel sets me apart from others.",
+    "about.p3": "Alongside my studies, I've also taken on part-time work to make good use of my free time and gain more experience. I'm active in organizational activities as part of my personal growth, particularly in building my communication, teamwork, and sense of responsibility.",
+    "about.p4": "I keep working to understand and develop the abilities I have. To me, every day is a chance to learn, grow, and become a better version of myself. Going forward, I want to keep improving myself and stay ready for new challenges and experiences.",
+
+    "data.eyebrow": "Personal Data",
+    "data.title": "Identity details",
+    "data.name": "Full Name",
+    "data.age": "Date of Birth",
+    "data.ageValue": "December 25, 2005",
+    "data.university": "University",
+    "data.major": "Major",
+    "data.status": "Status",
+    "data.statusValue": "Active Student",
+    "data.email": "Email",
+    "data.github": "GitHub",
+    "data.hobby": "Interest",
+    "data.hobbyValue": "Sports &amp; Pencak Silat",
+
+    "skills.eyebrow": "Skills",
+    "skills.title": "Skills &amp; experience",
+    "skills.hardTitle": "Technical / Hard Skills",
+    "skills.softTitle": "Soft Skills",
+    "skills.responsibility": "Fully accountable for every task and role entrusted to me.",
+    "skills.problemSolving": "Able to analyze problems and find effective solutions.",
+    "skills.communication": "Building good communication across different social settings.",
+    "skills.adaptability": "Quick to adapt to new situations and environments.",
+    "skills.teamwork": "Comfortable working within a team toward a shared goal.",
+    "skills.discipline": "Carrying out every responsibility with discipline and consistency.",
+    "skills.timeManagement": "Balancing time between academics, organizations, and other activities.",
+
+    "projects.eyebrow": "Projects &amp; Work",
+    "projects.title": "Projects I've worked on",
+    "projects.githubRepo": "GitHub Repo",
+
+    "project1.title": "Object Detection &amp; Digital Forensics (YOLOv8 + ELA)",
+    "project1.desc": "Computer vision system for object detection using YOLOv8, combined with Error Level Analysis (ELA) image forensics to verify photo manipulation.",
+    "project2.title": "Maternal Health Risk Prediction",
+    "project2.desc": "Streamlit web app that predicts maternal health risk (low, medium, high) using the Logistic Regression algorithm and the Maternal Health Risk dataset.",
+    "project3.title": "StorePahala — Fashion Website",
+    "project3.desc": "Responsive fashion store catalog website built with Bootstrap 5 and a modern, professional look.",
+    "project4.title": "ESP32-Based Intrusion Detection (IoT)",
+    "project4.desc": "ESP32-based door security system combining door sensor, ultrasonic sensor, buzzer, and servo, with real-time notifications via Telegram and Blynk.",
+    "project5.title": "RuangKampus — Flutter App",
+    "project5.desc": "Flutter mobile app for campus room booking with a glassmorphism interface, user authentication, and local SQLite storage.",
+
+    "education.eyebrow": "Education",
+    "education.title": "Academic background",
+    "education.program": "Information Technology Study Program",
+    "education.desc": "Status: Active Student — pursuing higher education while staying active in various organizations and personal development activities.",
+
+    "achievements.eyebrow": "Achievements, Certifications &amp; Organizations",
+    "achievements.title": "Evidence of my contributions and achievements",
+
+    "tag.pencakSilat": "Pencak Silat",
+    "tag.prestasiAtletik": "Athletic Achievement",
+    "tag.kedisiplinan": "Discipline",
+    "tag.coaching": "Coaching",
+    "tag.athletics": "Athletics",
+    "tag.sports": "Sports",
+    "tag.hmps": "HMPS",
+    "tag.publicRelations": "Public Relations",
+    "tag.communication": "Communication",
+    "tag.leadership": "Leadership",
+    "tag.pmii": "PMII",
+    "tag.hkog": "HKOG",
+    "tag.organization": "Organization",
+    "tag.teamwork": "Teamwork",
+
+    "achv1.title": "Pencak Silat Championship Winner",
+    "achv1.desc": "Won first place at a pencak silat championship through consistent training and strong discipline, reflecting a competitive mindset in facing challenges.",
+    "achv1.btn": "View Certificate",
+
+    "achv2.title": "Athletics Coach",
+    "achv2.desc": "Coached and mentored athletes in physical, technical, and mental development to help them reach peak performance in athletics.",
+    "achv2.btn": "View Athlete Documentation",
+
+    "achv3.title": "Public Relations Officer, HMPS Information Technology",
+    "achv3.desc": "Managed public communication and built relationships with internal and external parties to support the publication of work programs and coordinate activity information, improving the organization's communication effectiveness.",
+    "achv3.btn": "Activity Documentation",
+
+    "achv4.title": "PMII Board Member, HKOG Division",
+    "achv4.desc": "Designed programs and organized and coordinated activities with the team, while supporting member development through active organizational communication.",
+    "achv4.btn": "Activity Documentation",
+
+    "achv.galleryTitle": "Additional Proof Photos",
+    "achv.galleryEmpty": "No additional proof photos for this card yet.",
+
+    "interest.eyebrow": "Interests &amp; Achievements",
+    "interest.title": "Beyond the classroom",
+    "interest.p1": "I have a strong interest in sports, especially <strong>pencak silat</strong>, a traditional martial art that has become an important part of my life journey.",
+    "interest.p2": "Through consistent and disciplined training, I've earned a range of experience and achievements as a pencak silat athlete — a journey that has taught me the meaning of hard work, focus, and self-control.",
+    "interest.cardTitle": "Pencak Silat",
+    "interest.cardDesc": "Experience and achievements as a pencak silat athlete.",
+
+    "contact.eyebrow": "Contact",
+    "contact.title": "Let's get in touch",
+    "contact.desc": "Open to discussions, collaboration, or just saying hello. Feel free to reach me by email, WhatsApp, LinkedIn, or visit my GitHub profile.",
+
+    "footer.copy": "Fatih Maulana Alfarizi. Built with HTML, CSS &amp; JavaScript."
+  }
+};
+
+const LANG_STORAGE_KEY = "portfolio-lang";
+
+/* Terapkan bahasa ke seluruh elemen ber-atribut data-i18n */
+function applyLanguage(lang) {
+  const dict = TRANSLATIONS[lang] || TRANSLATIONS.id;
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key] !== undefined) {
+      el.innerHTML = dict[key];
+    }
+  });
+
+  document.documentElement.setAttribute("lang", lang);
+
+  // Perbarui tampilan tombol saklar bahasa
+  document.querySelectorAll(".lang-switch__option").forEach((opt) => {
+    opt.classList.toggle("is-active", opt.getAttribute("data-lang") === lang);
+  });
+
+  try {
+    localStorage.setItem(LANG_STORAGE_KEY, lang);
+  } catch (e) {
+    /* mode privat / storage diblokir — abaikan saja */
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================================================
+     1. BAHASA (ID / EN)
+     ========================================================= */
+  let currentLang = "id";
+  try {
+    currentLang = localStorage.getItem(LANG_STORAGE_KEY) === "en" ? "en" : "id";
+  } catch (e) { /* abaikan */ }
+  applyLanguage(currentLang);
+
+  const langSwitch = document.getElementById("langSwitch");
+  if (langSwitch) {
+    langSwitch.addEventListener("click", function () {
+      currentLang = currentLang === "id" ? "en" : "id";
+      applyLanguage(currentLang);
+      // Bila modal sedang terbuka, segarkan isinya ke bahasa baru
+      if (activeAchvCard) { openAchvDetail(activeAchvCard); }
+    });
+  }
+
+  /* =========================================================
+     2. TAHUN OTOMATIS DI FOOTER
+     ========================================================= */
+  const yearEl = document.getElementById("year");
+  if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+  /* =========================================================
+     3. ALAMAT EMAIL PRE-FILLED (3 tombol memakai 1 konstanta)
+     ========================================================= */
+  document.querySelectorAll("[data-mailto]").forEach(function (a) {
+    a.href = MAILTO_URL;
+  });
+
+  /* Tombol yang link-nya belum diisi (href="#") tidak boleh
+     melakukan apa pun, supaya tidak membuka tab kosong. */
+  document.querySelectorAll("a[data-empty-link]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); });
+  });
+
+  /* =========================================================
+     4. FALLBACK GAMBAR YANG BELUM ADA / GAGAL DIMUAT
+     Mengubah kotak gambar menjadi "Gambar belum tersedia"
+     alih-alih gambar rusak.
+     ========================================================= */
+  function markBrokenImage(img) {
+    const box = img.parentElement;
+    if (box) { box.classList.add("is-broken"); }
+    img.remove();
+  }
+
+  document.querySelectorAll("img[src]").forEach(function (img) {
+    if (img.complete) {
+      if (img.naturalWidth === 0) { markBrokenImage(img); }
+      return;
+    }
+    img.addEventListener("error", function () { markBrokenImage(img); }, { once: true });
+  });
+
+  /* =========================================================
+     5. NAVBAR: NAVIGASI STICKY + TOMBOL KEMBALI KE ATAS
+     ========================================================= */
+  const navbar = document.getElementById("navbar");
+  const backToTop = document.getElementById("backToTop");
+
+  /* Toast singkat: dipakai untuk memberi tahu bahwa sebuah berkas
+     (mis. CV) belum tersedia. Timer di-reset tiap pemanggilan. */
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+  function showToast(msg, ms) {
+    if (!toastEl) { return; }
+    toastEl.textContent = msg;
+    toastEl.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("is-visible");
+    }, ms || 3600);
+  }
+
+  if (navbar && backToTop) {
+    const onScroll = function () {
+      navbar.classList.toggle("is-scrolled", window.scrollY > 30);
+      backToTop.classList.toggle("is-visible", window.scrollY > 480);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* =========================================================
+     6. MENU MOBILE (HAMBURGER)
+     ========================================================= */
+  const navToggle = document.getElementById("navToggle");
+  const navLinks = document.getElementById("navLinks");
+
+  function setNavOpen(open) {
+    if (!navToggle || !navLinks) { return; }
+    navToggle.classList.toggle("is-open", open);
+    navLinks.classList.toggle("is-open", open);
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+  }
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener("click", function () {
+      setNavOpen(!navLinks.classList.contains("is-open"));
+    });
+
+    // Tutup menu mobile setelah salah satu link diklik
+    navLinks.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () { setNavOpen(false); });
+    });
+  }
+
+  /* =========================================================
+     7. ANIMASI MUNCUL SAAT ELEMEN MASUK LAYAR
+     ========================================================= */
+  const revealEls = document.querySelectorAll(".reveal");
+
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target); // animasi cukup sekali
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    );
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    // Browser lama tanpa IntersectionObserver: tampilkan semua langsung
+    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  // Jaring pengaman: kalau ada .reveal yang belum tampil, tampilkan.
+  setTimeout(function () {
+    document.querySelectorAll(".reveal:not(.is-visible)").forEach(function (el) {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) { el.classList.add("is-visible"); }
+    });
+  }, 2000);
+
+  /* =========================================================
+     8. MODAL DETAIL PRESTASI + LIGHTBOX
+    sampul & foto bukti diambil langsung dari index.html:
+       - Sampul              -> <img> di .achievement-card__thumb
+       - Foto bukti tambahan  -> atribut data-gallery="a.jpg,b.jpg"
+     ========================================================= */
+  const achvDetailModal = document.getElementById("achvDetailModal");
+  const achvDetailPanel = document.getElementById("achvDetailPanel");
+  const achvDetailBackdrop = document.getElementById("achvDetailBackdrop");
+  const achvDetailClose = document.getElementById("achvDetailClose");
+  const achvDetailImage = document.getElementById("achvDetailImage");
+  const achvDetailTags = document.getElementById("achvDetailTags");
+  const achvDetailTitle = document.getElementById("achvDetailTitle");
+  const achvDetailDesc = document.getElementById("achvDetailDesc");
+  const achvDetailGallery = document.getElementById("achvDetailGallery");
+  const achvDetailGalleryEmpty = document.getElementById("achvDetailGalleryEmpty");
+
+  const achvLightbox = document.getElementById("achvLightbox");
+  const achvLightboxBackdrop = document.getElementById("achvLightboxBackdrop");
+  const achvLightboxClose = document.getElementById("achvLightboxClose");
+  const achvLightboxImage = document.getElementById("achvLightboxImage");
+
+  /* Default-nya fungsi kosong supaya pemanggilan di bawah tetap aman
+     walaupun ada elemen yang tidak ada di HTML. */
+  let closeAchvDetail = function () {};
+  let closeLightbox = function () {};
+  let openAchvDetail = function () {};
+  let activeAchvCard = null;
+
+  if (achvDetailModal && achvDetailGallery && achvLightbox) {
+
+    /* ---------- Utilitas: kunci scroll + jebak fokus ---------- */
+    const FOCUSABLE =
+      'a[href], button:not([disabled]), input, textarea, select, [tabindex]:not([tabindex="-1"])';
+
+    function lockScroll(lock) {
+      document.body.classList.toggle("is-locked", !!lock);
+    }
+
+    function focusablesIn(container) {
+      /* PENTING: jangan pakai offsetParent. Untuk elemen ber-position:fixed
+         (mis. tombol tutup lightbox) offsetParent bernilai null, padahal
+         elemennya terlihat. Akibatnya daftar fokus kosong dan focus trap
+         gagal. getClientRects() berlaku untuk keduanya. */
+      return Array.prototype.slice
+        .call(container.querySelectorAll(FOCUSABLE))
+        .filter(function (el) {
+          return el.getClientRects().length > 0 &&
+                 !el.hasAttribute("disabled") &&
+                 getComputedStyle(el).visibility !== "hidden";
+        });
+    }
+
+    /* Jebak fokus (focus trap): Tab diputar keluar dari panel */
+    function trapFocus(panel, e) {
+      const items = focusablesIn(panel);
+      if (items.length === 0) { return; }
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault(); first.focus();
+      }
+    }
+
+    let lastFocusedDetail = null;
+    let lastFocusedLightbox = null;
+
+    /* ---------- Lightbox ---------- */
+    openLightbox = function (src) {
+      lastFocusedLightbox = document.activeElement;
+      achvLightboxImage.src = src;
+      achvLightboxImage.alt = "Pratinjau foto ukuran penuh";
+      achvLightbox.classList.add("is-open");
+      achvLightbox.setAttribute("aria-hidden", "false");
+      lockScroll(true);
+      achvLightboxClose.focus();
+    };
+
+    closeLightbox = function () {
+      achvLightbox.classList.remove("is-open");
+      achvLightbox.setAttribute("aria-hidden", "true");
+      achvLightboxImage.removeAttribute("src");
+      // Scroll tetap terkunci bila halaman detail masih terbuka
+      lockScroll(achvDetailModal.classList.contains("is-open"));
+      if (lastFocusedLightbox && typeof lastFocusedLightbox.focus === "function") {
+        lastFocusedLightbox.focus();
+      }
+      lastFocusedLightbox = null;
+    };
+
+    if (achvLightboxBackdrop) { achvLightboxBackdrop.addEventListener("click", closeLightbox); }
+    if (achvLightboxClose) { achvLightboxClose.addEventListener("click", closeLightbox); }
+
+    /* ---------- Galeri foto bukti tambahan ---------- */
+    function getGalleryFor(cardEl) {
+      const raw = (cardEl.dataset.gallery || "");
+      return raw.split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+    }
+
+    function renderDetailGallery(photos) {
+      // Bersihkan foto dari pemanggilan sebelumnya
+      achvDetailGallery.querySelectorAll(".achv-detail__photo").forEach(function (el) {
+        el.remove();
+      });
+      achvDetailGalleryEmpty.hidden = photos.length > 0;
+
+      photos.forEach(function (photoSrc, i) {
+        const wrap = document.createElement("div");
+        wrap.className = "achv-detail__photo";
+
+        const img = document.createElement("img");
+        img.src = photoSrc;
+        img.alt = "Foto bukti tambahan " + (i + 1);
+        img.loading = "lazy";
+        img.addEventListener("click", function () { openLightbox(photoSrc); });
+
+        wrap.appendChild(img);
+        achvDetailGallery.appendChild(wrap);
+      });
+    }
+
+    /* ---------- Halaman detail ---------- */
+    openAchvDetail = function (cardEl) {
+      activeAchvCard = cardEl;
+
+      const thumbImg = cardEl.querySelector(".achievement-card__thumb img");
+      const titleEl = cardEl.querySelector(".achievement-card__body h3");
+      const descEl = cardEl.querySelector(".achievement-card__body > p");
+      const tagEls = cardEl.querySelectorAll(".achievement-card__tags .achievement-card__tag");
+
+      if (achvDetailImage) {
+        const heroBox = achvDetailImage.parentElement;
+        heroBox.classList.remove("is-broken");
+        if (thumbImg) {
+          achvDetailImage.src = thumbImg.src;
+          achvDetailImage.alt = thumbImg.alt || "";
+        } else {
+          achvDetailImage.removeAttribute("src");
+          heroBox.classList.add("is-broken");
+        }
+      }
+      if (achvDetailTitle) { achvDetailTitle.textContent = titleEl ? titleEl.textContent : ""; }
+      if (achvDetailDesc) { achvDetailDesc.textContent = descEl ? descEl.textContent : ""; }
+
+      // Bangun ulang tag tanpa innerHTML
+      if (achvDetailTags) {
+        achvDetailTags.textContent = "";
+        Array.prototype.forEach.call(tagEls, function (t) {
+          const span = document.createElement("span");
+          span.className = "achievement-card__tag";
+          span.textContent = t.textContent;
+          achvDetailTags.appendChild(span);
+        });
+      }
+
+      renderDetailGallery(getGalleryFor(cardEl));
+
+      if (!achvDetailModal.classList.contains("is-open")) {
+        lastFocusedDetail = document.activeElement;
+      }
+      achvDetailModal.classList.add("is-open");
+      achvDetailModal.setAttribute("aria-hidden", "false");
+      lockScroll(true);
+      if (achvDetailClose) { achvDetailClose.focus(); }
+    };
+
+    closeAchvDetail = function () {
+      achvDetailModal.classList.remove("is-open");
+      achvDetailModal.setAttribute("aria-hidden", "true");
+      activeAchvCard = null;
+      lockScroll(achvLightbox.classList.contains("is-open"));
+      if (lastFocusedDetail && typeof lastFocusedDetail.focus === "function") {
+        lastFocusedDetail.focus();
+      }
+      lastFocusedDetail = null;
+    };
+
+    if (achvDetailBackdrop) { achvDetailBackdrop.addEventListener("click", closeAchvDetail); }
+    if (achvDetailClose) { achvDetailClose.addEventListener("click", closeAchvDetail); }
+
+    // Klik gambar sampul di modal -> buka lightbox
+    if (achvDetailImage) {
+      achvDetailImage.addEventListener("click", function () {
+        if (achvDetailImage.getAttribute("src")) { openLightbox(achvDetailImage.src); }
+      });
+      achvDetailImage.addEventListener("error", function () {
+        if (achvDetailImage.parentElement) { achvDetailImage.parentElement.classList.add("is-broken"); }
+      });
+    }
+
+    /* ---------- Delegasi klik untuk semua tombol "Lihat Piagam/Dokumentasi" ---------- */
+    document.addEventListener("click", function (e) {
+      const trigger = e.target.closest(".js-view-achv");
+      if (!trigger) { return; }
+      e.preventDefault();
+      const card = trigger.closest(".achievement-card");
+      if (card) { openAchvDetail(card); }
+    });
+
+    /* ---------- Keyboard: Escape menutup, Tab diputar (focus trap) ---------- */
+    document.addEventListener("keydown", function (e) {
+      const lbOpen = achvLightbox.classList.contains("is-open");
+      const dtOpen = achvDetailModal.classList.contains("is-open");
+
+      if (e.key === "Escape") {
+        if (lbOpen) { closeLightbox(); return; }
+        if (dtOpen) { closeAchvDetail(); }
+        return;
+      }
+
+      if (e.key === "Tab") {
+        if (lbOpen) { trapFocus(achvLightbox, e); return; }
+        if (dtOpen && achvDetailPanel) { trapFocus(achvDetailPanel, e); }
+      }
+    });
+  }
+
+  /* Escape untuk menu mobile.
+     Dipisah dari blok di atas supaya tetap bekerja walaupun
+     elemen modal someday dihapus dari HTML. */
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") { return; }
+    if (navLinks && navLinks.classList.contains("is-open")) {
+      setNavOpen(false);
+      if (navToggle) { navToggle.focus(); }
+    }
+  });
+
+  /* =========================================================
+     9. PEMERIKSAAN KETERSEDIAAN CV
+     Kalau file .pdf belum ada (mis. Repository dikirim tanpa CV),
+     tombol Unduh CV dinonaktifkan + diberi toast agar
+     pengunjung tidak mendapat 404 yang membingungkan.
+     Hanya berjalan saat halaman di-host via HTTP(S) — saat
+     dibuka langsung dari file:// fetch selalu gagal dan
+     kondisi ini sengaja diabaikan agar tombol tetap normal.
+     ========================================================= */
+  (function checkCvAvailability() {
+    const links = Array.prototype.slice.call(document.querySelectorAll("[data-cv-link]"));
+    if (!links.length) { return; }
+
+    links.forEach(function (a) {
+      const url = a.getAttribute("href");
+      if (!url || url.charAt(0) === "#") { return; }
+      a.addEventListener("click", function (e) {
+        if (a.dataset.cvMissing === "1") {
+          e.preventDefault();
+          showToast(a.dataset.cvMissingMsg || "Berkas CV belum tersedia.");
+        }
+      });
+    });
+
+    const first = links.find(function (a) {
+      const u = a.getAttribute("href");
+      return u && u.charAt(0) !== "#";
+    });
+    if (!first) { return; }
+
+    fetch(first.getAttribute("href"), { method: "HEAD" })
+      .then(function (r) {
+        if (r.ok) { return; }
+        links.forEach(function (a) {
+          const u = a.getAttribute("href");
+          if (!u || u.charAt(0) === "#") { return; }
+          a.dataset.cvMissing = "1";
+          a.dataset.cvMissingMsg = "CV belum diunggah. Hubungi saya lewat email atau WhatsApp.";
+          a.classList.add("is-unavailable");
+          a.setAttribute("aria-disabled", "true");
+          a.removeAttribute("download");
+        });
+      })
+      .catch(function () {
+        // dibuka lewat file:// atau sedang offline -> biarkan apa adanya
+      });
+  })();
+
+});
+</script>
+</body>
+</html>
