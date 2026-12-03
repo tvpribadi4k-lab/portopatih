@@ -35,34 +35,26 @@ Website portofolio pribadi — HTML, CSS & JavaScript murni (tanpa framework/bui
 
 ## 📝 Cara Memperbarui Website
 
-### Saat Git integration belum tersambung (status awal)
-
-Ubah kode di VS Code, lalu jalankan di terminal folder proyek:
+Git integration **sudah tersambung** — ubah kode di VS Code, lalu jalankan di terminal folder proyek:
 
 ```bash
 git add .
 git commit -m "deskripsi perubahan"
 git push
+```
+
+Vercel akan **deploy otomatis** dalam ~30 detik ke https://portofolio-fatih-virid.vercel.app
+
+**Alternatif (deploy manual tanpa push):**
+
+```bash
 vercel deploy --prod
 ```
 
-### Setelah Git integration tersambung (recommended)
-
-Cukup:
-
-```bash
-git add .
-git commit -m "deskripsi perubahan"
-git push
-```
-
-Vercel akan **deploy otomatis** dalam ~30 detik.
-
-**Menyambungkan Git (satu kali):**
-1. Buka https://vercel.com → project **portofolio-fatih** → **Settings → Git**
-2. Pilih repo **tvpribadi4k-lab/portopatih**
-3. Bila diminta, install **Vercel GitHub App** pada akun/org `tvpribadi4k-lab` → Authorize
-4. Selesai — setiap `git push` ke branch `main` otomatis deploy
+**Konfigurasi Git integration (sudah aktif):**
+- Repository: `tvpribadi4k-lab/portopatih`
+- Production branch: `main`
+- Pengaturan: https://vercel.com/fthmaulana/portofolio-fatih/settings/git
 
 ## 🌐 Custom Domain (opsional)
 
